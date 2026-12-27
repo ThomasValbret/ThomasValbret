@@ -8,10 +8,19 @@ Je voulais automatiser une tâche. J’ai construit une fabrique d’agents, pui
 
 <br clear="right">
 
-| Atelier | Pour commencer |
+## Trois portes d’entrée
+
+| [![Corbeau mécanique choisissant une clé](nimagent.webp)](https://github.com/ThomasValbret/NimAgentLibrary) | [![Calculateur à matrices](nimml.webp)](https://github.com/ThomasValbret/nimML) | [![Habitat orbital en coupe](vaisseau.webp)](https://github.com/ThomasValbret/Le-vaisseau) |
+| --- | --- | --- |
+| **[NimAgent](https://github.com/ThomasValbret/NimAgentLibrary#quickstart)** | **[NimML](https://github.com/ThomasValbret/nimML#quick-start)** | **[Le Vaisseau](https://github.com/ThomasValbret/Le-vaisseau/blob/main/docs/regles.md)** |
+| Donner un outil à un agent et définir ce qu’il peut en faire. | Entraîner un modèle sur CPU et mesurer le coût des calculs. | Gérer un équipage pendant un siècle, de 2156 à 2256. |
+
+## Les ateliers
+
+| Atelier | Autres projets |
 | --- | --- |
-| [NimWorld](https://github.com/nimWorld) | [Écrire un agent](https://github.com/ThomasValbret/NimAgentLibrary) · [Entraîner un modèle](https://github.com/ThomasValbret/nimML) · [Construire un logiciel](https://github.com/ThomasValbret/nimfactory) |
-| [Game Generation](https://github.com/Game-generation) | [Embarquer en 2156](https://github.com/ThomasValbret/Le-vaisseau) · [Simuler un foyer](https://github.com/ThomasValbret/nimGen_pyGen) · [Explorer le noyau commun](https://github.com/ThomasValbret/noyau-universel) |
-| [Forge & Craps](https://github.com/ForgeandCraps) | [Relancer une campagne de tests](https://github.com/ThomasValbret/Omnitest) |
+| [NimWorld](https://github.com/nimWorld) | [Orchestrer des agents](https://github.com/ThomasValbret/nimgraph) · [Construire un logiciel](https://github.com/ThomasValbret/nimfactory) · [Rejouer les tests](https://github.com/ThomasValbret/Omnitest) |
+| [Game Generation](https://github.com/Game-generation) | [Construire une station](https://github.com/Game-generation/.github/blob/main/PLAYTEST.md) · [Simuler un foyer](https://github.com/ThomasValbret/nimGen_pyGen) · [Explorer le noyau commun](https://github.com/ThomasValbret/noyau-universel) |
+| [Forge & Craps](https://github.com/ForgeandCraps) | [Composer un graphe avec Sylve](https://github.com/ThomasValbret/Sylve) · [Explorer Double-Miroir](https://github.com/ThomasValbret/Double-Miroir) |
 
 *I build native Nim tools for AI agents, CPU machine learning and reproducible testing. I also design simulation games.*
